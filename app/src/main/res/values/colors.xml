@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Dark Obsidian Engineering Palette -->
+    <color name="bg_canvas">#FF0B0F14</color>
+    <color name="bg_surface">#FF121821</color>
+    <color name="bg_surface_elevated">#FF17202C</color>
+    <color name="bg_terminal">#FF070A0E</color>
+    <color name="stroke_subtle">#FF223042</color>
+    <color name="stroke_active">#FF38BDF8</color>
+
+    <!-- Brand & Semantic Accents -->
+    <color name="accent_cyan">#FF38BDF8</color>
+    <color name="accent_cyan_dim">#3338BDF8</color>
+    <color name="accent_crimson">#FFD70A53</color>
+    <color name="accent_crimson_dim">#33D70A53</color>
+    <color name="status_ok">#FF22C55E</color>
+    <color name="status_ok_dim">#2922C55E</color>
+    <color name="status_warn">#FFF59E0B</color>
+    <color name="status_warn_dim">#29F59E0B</color>
+    <color name="status_error">#FFEF4444</color>
+    <color name="status_error_dim">#29EF4444</color>
+    <color name="status_neutral">#FF64748B</color>
+    <color name="status_neutral_dim">#2964748B</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#FFF1F5F9</color>
+    <color name="text_secondary">#FF94A3B8</color>
+    <color name="text_muted">#FF64748B</color>
+    <color name="text_on_accent">#FF06131E</color>
+
+    <!-- Ripple -->
+    <color name="ripple_light">#3338BDF8</color>
+    <color name="ripple_danger">#33EF4444</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

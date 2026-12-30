@@ -1,0 +1,6 @@
+{
+  "name": "HamidOS",
+  "description": "Rooted Debian ARM64 CHROOT environment manager with official Google Chrome ARM64 setup and graphical readiness diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

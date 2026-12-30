@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HamidOS</string>
+    <string name="app_subtitle">Phase 1 · Rooted Debian ARM64 CHROOT</string>
+    <string name="app_badge_arch">ARM64 · ROOT</string>
+    <string name="app_phase_note">Foundation manager for native Wayland desktop (Phase 2)</string>
+
+    <string name="section_system_status">System Status</string>
+    <string name="section_controls">Lifecycle &amp; Management</string>
+    <string name="section_console">Live Output &amp; Diagnostics</string>
+    <string name="section_phase2_readiness">Graphical Readiness</string>
+
+    <string name="status_label_root">Root Access</string>
+    <string name="status_label_arch">Architecture</string>
+    <string name="status_label_debian">Debian RootFS</string>
+    <string name="status_label_mounts">Mounts</string>
+    <string name="status_label_chroot">CHROOT Session</string>
+    <string name="status_label_chrome">Google Chrome</string>
+    <string name="status_label_storage">Storage</string>
+    <string name="status_label_selinux">SELinux</string>
+
+    <string name="status_unknown">Unchecked</string>
+    <string name="status_checking">Checking…</string>
+    <string name="status_granted">UID 0 Granted</string>
+    <string name="status_denied">Denied / Missing</string>
+    <string name="status_installed">Installed</string>
+    <string name="status_not_installed">Not Installed</string>
+    <string name="status_mounted">Mounted</string>
+    <string name="status_unmounted">Unmounted</string>
+    <string name="status_running">Running</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_verified">Verified</string>
+    <string name="status_warning">Attention</string>
+
+    <string name="btn_check_root">Check Root</string>
+    <string name="btn_install_debian">Install Debian</string>
+    <string name="btn_mount_fs">Mount Filesystems</string>
+    <string name="btn_start_chroot">Start Chroot</string>
+    <string name="btn_stop_chroot">Stop Chroot</string>
+    <string name="btn_install_chrome">Install Chrome</string>
+    <string name="btn_verify_chrome">Verify Chrome</string>
+    <string name="btn_open_shell">Open Linux Shell</string>
+    <string name="btn_view_logs">View Logs</string>
+    <string name="btn_check_gpu">GPU Readiness</string>
+    <string name="btn_run_tests">Run Tests A–E</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_send">Run</string>
+    <string name="btn_copy">Copy</string>
+    <string name="btn_refresh">Refresh</string>
+
+    <string name="shell_title">Debian CHROOT Shell</string>
+    <string name="shell_hint">Enter Linux command (runs inside chroot)…</string>
+    <string name="shell_quick_uname">uname -m</string>
+    <string name="shell_quick_os">os-release</string>
+    <string name="shell_quick_id">id</string>
+    <string name="shell_quick_check">echo OK</string>
+    <string name="shell_quick_dpkg">dpkg arch</string>
+    <string name="shell_quick_chrome">chrome ver</string>
+
+    <string name="logs_title">System &amp; Operation Logs</string>
+    <string name="report_title">Validation Test Report (A–E)</string>
+    <string name="gpu_title">Graphical Readiness Inspection</string>
+
+    <string name="cd_hamidos_logo">HamidOS logo</string>
+    <string name="cd_hero_banner">HamidOS systems engineering banner</string>
+    <string name="cd_refresh_status">Refresh system status</string>
+    <string name="cd_close_dialog">Close dialog</string>
+    <string name="cd_send_command">Execute command inside Debian chroot</string>
+
+    <string name="toast_copied">Copied to clipboard</string>
+    <string name="toast_logs_cleared">Logs cleared</string>
+    <string name="toast_root_required">Root access (UID 0) is required before continuing.</string>
+    <string name="error_no_root_message">Root access unavailable. HamidOS requires an already-rooted Android device with a working su binary returning UID 0. This app never attempts to root your device automatically.</string>
+    <string name="console_placeholder">Ready. Tap \"Check Root\" to inspect su, UID 0, SELinux, mount privileges, storage, and CPU architecture.</string>
+    <string name="progress_idle">Idle</string>
+    <string name="progress_busy">Working…</string>
+</resources>
